@@ -1,16 +1,102 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Tech-panda1/Tech-panda1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p><sub>WOW PROFILE · TECH-PANDA1 · LIVE</sub></p>
 
-Here are some ideas to get you started:
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=tech-panda1"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=living-identity&label=MOLATELO%20SETSIBA%20&v=wow-living-identity-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/hero?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=living-identity&label=MOLATELO%20SETSIBA%20&v=wow-living-identity-1&mode=dark" width="100%" alt="MOLATELO SETSIBA animated Living Identity portrait and ASCII name" />
+</picture></a>
+<p><strong>Frontend or full-stack engineer</strong> · the public internet</p>
+<p>Building useful things and sharing the work in public.</p>
+<p><a href="https://github.com/tech-panda1">GitHub</a></p>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>Identity, with signal</h2>
+
+<table width="100%" style="display:table;width:100%;table-layout:fixed;">
+<tr>
+<td width="62%" valign="top"><p>Building useful things and sharing the work in public.</p><p><strong>Focus:</strong> `CSS` · `HTML`</p><p><sub>Thoughtful collaboration, ambitious products, and useful open source.</sub></p></td>
+<td width="38%" valign="top"><p><code>LIVE SIGNAL</code></p><p><strong>7</strong> repos<br /><strong>2</strong> stars<br /><strong>30</strong> contributions<br /><strong>0</strong> followers</p></td>
+</tr>
+</table>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>What moves the work</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&items=CSS%3A%3ACurrent%20focus%7CHTML%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/highlights?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&items=CSS%3A%3ACurrent%20focus%7CHTML%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=dark" width="100%" alt="MOLATELO SETSIBA animated profile highlights" />
+</picture>
+
+<p align="center"><sub>Positioning is useful when the proof is close behind it.</sub></p>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>The tools behind the signal</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=wow&v=wow-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=wow&v=wow-stack-1&mode=dark" width="100%" alt="MOLATELO SETSIBA animated technology stack" />
+</picture>
+
+<p align="center"><sub>CSS · HTML · chosen for the work, not the trend</sub></p>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>Built, shipped, shared</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&repos=tech-panda1%2FCapitec-front-page%2Ctech-panda1%2FE-store-%2Ctech-panda1%2FChartBot%2Ctech-panda1%2FCE-RG&variant=wow&v=wow-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&repos=tech-panda1%2FCapitec-front-page%2Ctech-panda1%2FE-store-%2Ctech-panda1%2FChartBot%2Ctech-panda1%2FCE-RG&variant=wow&v=wow-projects-1&mode=dark" width="100%" alt="MOLATELO SETSIBA animated project constellation" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&repos=tech-panda1%2FCapitec-front-page%2Ctech-panda1%2FE-store-%2Ctech-panda1%2FChartBot%2Ctech-panda1%2FCE-RG&variant=wow-timeline&v=wow-timeline-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&repos=tech-panda1%2FCapitec-front-page%2Ctech-panda1%2FE-store-%2Ctech-panda1%2FChartBot%2Ctech-panda1%2FCE-RG&variant=wow-timeline&v=wow-timeline-1&mode=dark" width="100%" alt="MOLATELO SETSIBA animated project launch timeline" />
+</picture>
+
+<table width="100%">
+<tr>
+<td width="25%" valign="top"><p><strong><a href="https://github.com/Tech-panda1/Capitec-front-page">Capitec-front-page</a></strong></p><p>A lightweight Capitec Bank UI prototype built with HTML and CSS.</p><p><sub>Open source · ⭐ 1</sub></p></td>
+<td width="25%" valign="top"><p><strong><a href="https://github.com/Tech-panda1/E-store-">E-store-</a></strong></p><p>This website focus on display the layout of the E-store of Lebo</p><p><sub>Open source · ⭐ 1</sub></p></td>
+<td width="25%" valign="top"><p><strong><a href="https://github.com/Tech-panda1/ChartBot">ChartBot</a></strong></p><p>A selected project from this public body of work.</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="25%" valign="top"><p><strong><a href="https://github.com/Tech-panda1/CE-RG">CE-RG</a></strong></p><p>Citizen Engagement &amp; Responsive Govenment</p><p><sub>Open source · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>Momentum, made visible</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=wow&v=wow-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="MOLATELO SETSIBA animated GitHub signal" />
+</picture>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>The trail behind the work</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=wow&v=wow-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="MOLATELO SETSIBA contribution energy field" />
+</picture>
+
+<p align="center"><sub>0 day current streak · 11 active days</sub></p>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<div align="center">
+<p><sub>KEEP THE SIGNAL MOVING</sub></p>
+<h2>Make something worth noticing</h2>
+<p>I like working with people who care about craft, context, and shipping the useful version.</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=wow&v=wow-social-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/social?username=tech-panda1&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F292161312%3Fu%3Dedc042fe94baee6619f4fe8f737dc0483f9a7f7c%26v%3D4&variant=wow&v=wow-social-1&mode=dark" width="100%" alt="MOLATELO SETSIBA contact links" />
+</picture>
+<p><a href="https://github.com/tech-panda1">GitHub</a></p>
+<p><sub>MOLATELO SETSIBA · Wow Profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=tech-panda1">GitSkins</a></sub></p>
+</div>
